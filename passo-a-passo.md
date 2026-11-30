@@ -32,9 +32,9 @@ Para mostrar o quão simples é, pode mostrar o código em /exemplo/main.py
 
 Para rodar: 
 
-´´´
+```
 python3 exemplo/main.py
-´´´ 
+```
 
 Ou abre automaticamente ou você mesmo acessa http://localhost:8080 para mostrar
 
